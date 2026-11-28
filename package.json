@@ -1,0 +1,21 @@
+{
+  "name": "playwright-saucedemo-testleri",
+  "version": "1.0.0",
+  "description": "SauceDemo üzerinde Playwright ile uçtan uca web testleri",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "codegen": "playwright codegen https://www.saucedemo.com",
+    "test:yavas": "SLOWMO=800 playwright test --headed --workers=1",
+    "test:adim": "playwright test --debug"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  },
+  "private": true
+}
